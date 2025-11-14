@@ -1,0 +1,157 @@
+{
+  "places": [
+    {
+      "name": "The Press Shop",
+      "town": "Bowral",
+      "tags": [
+        "breakfast",
+        "coffee"
+      ],
+      "description": "Stylish caf\u00e9 known for excellent coffee, pastries and brunch."
+    },
+    {
+      "name": "Dirty Janes",
+      "town": "Bowral",
+      "tags": [
+        "vintage"
+      ],
+      "description": "Iconic vintage market with multiple stalls selling clothes, furniture and oddities."
+    },
+    {
+      "name": "Lancelot Hill Antiques",
+      "town": "Bowral",
+      "tags": [
+        "antiques"
+      ],
+      "description": "Curated antiques and collectibles along Bong Bong St."
+    },
+    {
+      "name": "The Bowral Hotel",
+      "town": "Bowral",
+      "tags": [
+        "pub",
+        "lunch"
+      ],
+      "description": "Classic pub for casual lunch, beers and relaxed vibe."
+    },
+    {
+      "name": "Royal Hotel Bowral",
+      "town": "Bowral",
+      "tags": [
+        "pub",
+        "dinner"
+      ],
+      "description": "Cosy pub dinner option in Bowral."
+    },
+    {
+      "name": "PepperGreen Estate",
+      "town": "Berrima",
+      "tags": [
+        "winery",
+        "cellar door"
+      ],
+      "description": "Premium cool-climate wines in historic building in Berrima."
+    },
+    {
+      "name": "Bendooley Estate",
+      "town": "Berrima",
+      "tags": [
+        "winery"
+      ],
+      "description": "Picturesque estate with wine tastings and vineyard views."
+    },
+    {
+      "name": "See Thru Pool",
+      "town": "Southern Highlands",
+      "tags": [
+        "swimming",
+        "nature"
+      ],
+      "description": "Deep swimming hole; check conditions before entering."
+    },
+    {
+      "name": "Berrima Village",
+      "town": "Berrima",
+      "tags": [
+        "heritage",
+        "walk",
+        "shops"
+      ],
+      "description": "Historic village atmosphere, river reserve, boutiques & cafes."
+    }
+  ],
+  "tips": [
+    "Bowral \u2194 Berrima drive ~10\u201315 minutes.",
+    "Weekends get busy; wineries may require bookings.",
+    "For swimming holes, always check depth and hazards before entering.",
+    "Morning is best for vintage shopping finds."
+  ],
+  "itinerary": {
+    "day1": [
+      {
+        "time": "08:30",
+        "title": "Breakfast at The Press Shop",
+        "category": "breakfast",
+        "notes": "Coffee + brunch in Bowral."
+      },
+      {
+        "time": "10:00",
+        "title": "Vintage at Dirty Janes",
+        "category": "vintage",
+        "notes": "Stalls with clothing & decor."
+      },
+      {
+        "time": "11:15",
+        "title": "Antiques at Lancelot Hill",
+        "category": "antiques"
+      },
+      {
+        "time": "12:45",
+        "title": "Lunch at The Bowral Hotel",
+        "category": "pub"
+      },
+      {
+        "time": "15:00",
+        "title": "Bowral Stroll",
+        "category": "walk"
+      },
+      {
+        "time": "18:30",
+        "title": "Dinner at Royal Hotel Bowral",
+        "category": "pub"
+      }
+    ],
+    "day2": [
+      {
+        "time": "08:30",
+        "title": "Quick caf\u00e9 in Bowral",
+        "category": "breakfast"
+      },
+      {
+        "time": "11:00",
+        "title": "PepperGreen Estate tasting",
+        "category": "winery"
+      },
+      {
+        "time": "12:45",
+        "title": "Bendooley Estate tasting",
+        "category": "winery"
+      },
+      {
+        "time": "15:00",
+        "title": "See Thru Pool dip",
+        "category": "swimming"
+      },
+      {
+        "time": "16:30",
+        "title": "Berrima Village wander",
+        "category": "walk"
+      },
+      {
+        "time": "18:30",
+        "title": "Berrima pub dinner",
+        "category": "pub"
+      }
+    ]
+  }
+}
